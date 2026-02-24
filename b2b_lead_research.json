@@ -1,0 +1,207 @@
+{
+  "metadata": {
+    "generated_date": "2026-02-24",
+    "methodology": "Public web research using web search, company websites, Crunchbase, GetLatka, Inc. 5000 lists, Starter Story, Practical Founders, and LinkedIn public profile snippets.",
+    "limitations": [
+      "LinkedIn activity could NOT be fully verified without a logged-in session. Posting frequency assessments are based on publicly indexed LinkedIn post snippets from web search results and should be treated as directional, not definitive.",
+      "Revenue figures marked 'confirmed' come from GetLatka, Inc. 5000 data, or company announcements. 'Inferred' figures use employee count, funding stage, and pricing signals as proxies.",
+      "Personal digital presence was assessed via web search for personal websites, podcast guest appearances, blog posts, press interviews, and bylines. Absence of results does not guarantee absence of presence — only low discoverability."
+    ],
+    "compliance_note": "All data sourced from publicly available information only. No paywalled scraping, no personal emails or phone numbers collected, no LinkedIn login used."
+  },
+  "leads": [
+    {
+      "full_name": "Michael Magnan",
+      "title": "Founder & CEO",
+      "company_name": "AdvizorPro",
+      "linkedin_url": "https://www.linkedin.com/in/michaelmagnan/",
+      "location": "Atlanta, GA",
+      "revenue_band": "1-5M confirmed",
+      "evidence": {
+        "revenue_sources": [
+          "https://getlatka.com/companies/advizorpro",
+          "https://advizorpro.com/post/advizorpro-inc-5000",
+          "https://www.inc.com/profile/planpro-solutions"
+        ],
+        "revenue_detail": "$2.5M revenue confirmed via GetLatka (2025). Inc. 5000 2024 (#889) and 2025 (#1464). Bootstrapped ($0 raised). 23 employees.",
+        "activity_check_note": "Only 1 personal LinkedIn post found indexed in 2025 (team accomplishment post, activity ID 7305950372295036929). No other personal posts discovered. Company blog posts authored by him exist on advizorpro.com but these are company updates, not personal LinkedIn content. Rule triggered: fewer than 2 posts in 60 days (high confidence).",
+        "presence_flags": [
+          "No personal website or blog found",
+          "No podcast guest appearances discovered",
+          "No notable press interviews or bylines beyond Inc. 5000 listing and industry data citations",
+          "LinkedIn headline is professional/generic ('Founder & CEO at AdvizorPro'), not content-creator style"
+        ],
+        "presence_assessment": "Meets 3+ 'weak presence' criteria: no personal site, no podcast appearances, low discoverability, sparse LinkedIn profile."
+      },
+      "score": 10
+    },
+    {
+      "full_name": "Jim Schimpf",
+      "title": "CEO & Co-Founder",
+      "company_name": "Chattr",
+      "linkedin_url": "https://www.linkedin.com/in/jim-schimpf-7910a4a/",
+      "location": "Tampa, FL",
+      "revenue_band": "1-5M confirmed",
+      "evidence": {
+        "revenue_sources": [
+          "https://getlatka.com/companies/chattr/team",
+          "https://embarccollective.com/chattr/"
+        ],
+        "revenue_detail": "$3M revenue confirmed via GetLatka (2024). 17 employees. Raised $3.7M seed from Florida Funders (2022). HR tech / AI recruiting automation.",
+        "activity_check_note": "2-3 posts found indexed in 2025: ChattrIQ product launch (July 2025), partner praise post, and company milestone posts. Posts appear clustered around product launches rather than consistent cadence. Rule triggered: no original posts in last 30 days (probable — posts appear episodic around milestones, not regular).",
+        "presence_flags": [
+          "No personal website or blog found",
+          "One profile feature on Embarc Collective (Tampa accelerator blog) — not a major press outlet",
+          "No regular podcast guest appearances discovered",
+          "LinkedIn headline is functional ('CEO & Co-Founder at Chattr'), not thought-leadership oriented"
+        ],
+        "presence_assessment": "Meets 2+ 'weak presence' criteria: no personal site, low discoverability, no consistent content. Embarc Collective feature is his main external mention."
+      },
+      "score": 9
+    },
+    {
+      "full_name": "Bryan Scanlon",
+      "title": "Co-Founder & CEO",
+      "company_name": "Look Left Marketing",
+      "linkedin_url": "https://www.linkedin.com/in/bryanscanlon/",
+      "location": "San Francisco, CA",
+      "revenue_band": "1-5M confirmed",
+      "evidence": {
+        "revenue_sources": [
+          "https://getlatka.com/companies/Look_Left_Marketing",
+          "https://www.inc.com/profile/look-left-marketing",
+          "https://www.lookleftmarketing.com/company"
+        ],
+        "revenue_detail": "$1.8M revenue confirmed via GetLatka. 12 employees. Bootstrapped ($0 raised). Inc. 5000 2024. Inc. Regionals Pacific #131 (2024). B2B tech PR & content marketing agency specializing in security, cloud, AI.",
+        "activity_check_note": "ZoomInfo notes 'very low activity levels' for the company. Bryan Scanlon's personal LinkedIn posts were not prominently indexed in web search results for 2025. His headline ('Clever PR, digital and content marketing for B2B tech companies') is professional but not indicative of active thought leadership posting. Rule triggered: fewer than 2 posts in 60 days (moderate confidence based on low indexed activity).",
+        "presence_flags": [
+          "No personal website or speaking page found",
+          "Company has a podcast page on lookleftmarketing.com but Scanlon's personal podcast appearances are limited",
+          "Strong career history (former Publicis Groupe executive) but low personal digital footprint",
+          "No notable personal bylines or press profiles found in web search"
+        ],
+        "presence_assessment": "Meets 2+ 'weak presence' criteria: no personal site, limited personal podcast/press footprint, low personal discoverability despite strong career background."
+      },
+      "score": 8
+    },
+    {
+      "full_name": "Veronique James",
+      "title": "Founder & CEO",
+      "company_name": "The James Agency",
+      "linkedin_url": "https://www.linkedin.com/in/veroniquejames",
+      "location": "Scottsdale, AZ",
+      "revenue_band": "1-5M confirmed",
+      "evidence": {
+        "revenue_sources": [
+          "https://www.inc.com/profile/the-james-agency",
+          "https://azbigmedia.com/business/marketing/the-james-agency-celebrates-20-years-of-marketing-and-pr-innovation/",
+          "https://thejamesagency.com/about/"
+        ],
+        "revenue_detail": "$3M revenue confirmed via Inc. magazine (2025). ~35-40 employees. 20-year-old B2B integrated marketing consultancy. Inc. 5000 2024 (#3394). Inc. Best Workplaces 2024 and 2025.",
+        "activity_check_note": "LinkedIn posts found are company-focused: team member anniversaries, client project showcases (Fox Restaurant Concepts, Phoenix Children's), and agency news. No original thought leadership or long-form posts visible. Posting appears moderate but company-news-driven, not personal content. Rule triggered: no original posts in last 30 days (moderate confidence — posts appear to be client/team news rather than original thought leadership).",
+        "presence_flags": [
+          "No personal website or speaking page found",
+          "2 podcast guest appearances in 2025 (Desuckify Work, Growth Think Tank) — moderate discoverability",
+          "Local/regional press coverage (ShoutOut Arizona, AZ Big Media, Your Valley) but not national",
+          "LinkedIn headline is company-focused, not personal-brand oriented"
+        ],
+        "presence_assessment": "Meets 2 'weak presence' criteria: no personal site, little long-form/newsletter content. However, she has local press and podcast appearances which reduce her qualification slightly."
+      },
+      "score": 8
+    },
+    {
+      "full_name": "Paul St. Onge",
+      "title": "CEO & Co-Founder",
+      "company_name": "Doing Good Digital",
+      "linkedin_url": "https://www.linkedin.com/in/paulstonge/",
+      "location": "Santa Monica / Laguna Beach, CA",
+      "revenue_band": "1-5M inferred",
+      "evidence": {
+        "revenue_sources": [
+          "https://www.doinggoodagency.com/inc_5000/",
+          "https://www.inc.com/profile/doing-good-digital"
+        ],
+        "revenue_detail": "Revenue inferred as $2M-$5M based on Inc. 5000 qualification (minimum $2M revenue required for 2023). 15 full-time employees. Inc. 5000 2024 (#3202). Digital agency serving nonprofits/healthcare. Founded 2018 from a Santa Monica studio apartment.",
+        "activity_check_note": "LinkedIn posts found include a UNHCR Canada donation post (2021) and company updates. Very limited personal post activity indexed. No recent 2025 personal posts discovered in web search. Rule triggered: last original post older than 45 days (moderate confidence based on sparse indexed activity).",
+        "presence_flags": [
+          "No personal website or blog found",
+          "No podcast guest appearances discovered",
+          "Limited press coverage beyond Inc. 5000 listing and Blackbaud partner award",
+          "LinkedIn headline/about is professional and company-focused, not personal-brand oriented"
+        ],
+        "presence_assessment": "Meets 3+ 'weak presence' criteria: no personal site, no podcast, low discoverability, sparse LinkedIn profile."
+      },
+      "score": 8
+    },
+    {
+      "full_name": "Josh Ho",
+      "title": "Founder & CEO",
+      "company_name": "Referral Rock",
+      "linkedin_url": "https://www.linkedin.com/in/joshuajho/",
+      "location": "Columbia, MD (Washington DC-Baltimore Area)",
+      "revenue_band": "1-5M inferred",
+      "evidence": {
+        "revenue_sources": [
+          "https://practicalfounders.com/podcast/27-bootstrapped-to-over-3m-arr-with-software-for-saas-product-managers-sarah-hum/",
+          "https://saasclub.io/podcast/josh-ho-referral-rock-bootstrapped-saas-217/",
+          "https://referralrock.com/blog/referral-rock-stories-in-your-ears-via-podcasts-with-founder-josh-ho/"
+        ],
+        "revenue_detail": "Revenue inferred as ~$3M based on $70K+ MRR mentioned in SaaS Club podcast and Practical Founders episode (~$840K-$1M+ at time of interview, with continued growth to ~$3M ARR per Practical Founders 2025 feature). ~20 employees. Fully bootstrapped. B2B referral marketing SaaS.",
+        "activity_check_note": "Personal LinkedIn posts appear low-frequency. Posts indexed include 'Making referral magic happen' (late 2024) and occasional SaaS growth reflections. Much of his content is distributed via the Referral Rock company page and podcast guest appearances rather than personal LinkedIn posts. Rule triggered: fewer than 2 posts in 60 days (moderate confidence).",
+        "presence_flags": [
+          "Has a personal blog (mojoho.com) with infrequent posts — reduces qualification",
+          "Multiple podcast guest appearances (SaaS Club, Practical Founders, Code Story, Ryan Staley) — moderate discoverability",
+          "No dedicated speaking page or notable press profiles beyond SaaS community",
+          "LinkedIn about section appears descriptive but not content-heavy"
+        ],
+        "presence_assessment": "Borderline on 'weak presence': meets 2 criteria (limited long-form cadence, no speaking page) but has a personal blog and podcast appearances that increase his digital footprint. Weaker qualification than leads above."
+      },
+      "score": 7
+    },
+    {
+      "full_name": "David Daneshgar",
+      "title": "Co-Founder & CEO",
+      "company_name": "Whippy",
+      "linkedin_url": "https://www.linkedin.com/in/david-daneshgar-a47474b",
+      "location": "Los Angeles, CA",
+      "revenue_band": "1-5M confirmed",
+      "evidence": {
+        "revenue_sources": [
+          "https://getlatka.com/companies/whippy",
+          "https://medium.com/authority-magazine/david-daneshgar-of-whippy-ai-second-chapters-how-i-reinvented-myself-in-the-second-chapter-of-my-1f05fca09f62"
+        ],
+        "revenue_detail": "$4M ARR confirmed via GetLatka. ~600 customers. B2B AI-powered SMS, email, and voice communication platform. Previously co-founded BloomNation (scaled to $1B+ in processed sales). WSOP champion.",
+        "activity_check_note": "Multiple LinkedIn posts found in 2025: 'Second Chapters' Authority Magazine feature (May 2025), 'How Whippy Turned a Profit' post, and company milestone announcements. Posts appear clustered around company events/press. Borderline on posting frequency — may have 2+ posts in 60 days during active periods but could fall below threshold in quieter months. Rule triggered: uncertain — borderline qualification.",
+        "presence_flags": [
+          "No personal website found",
+          "Authority Magazine interview and Nathan Latka podcast appearance — moderate press footprint",
+          "WSOP fame gives him some personal brand recognition outside tech",
+          "LinkedIn headline appears company-focused and professional"
+        ],
+        "presence_assessment": "Borderline on 'weak presence': meets 2 criteria (no personal site, sparse LinkedIn about) but has press coverage (Authority Magazine, Latka podcast) and poker fame that increase discoverability."
+      },
+      "score": 7
+    },
+    {
+      "full_name": "Patrick Blickman",
+      "title": "CEO",
+      "company_name": "REACH.ai",
+      "linkedin_url": "https://www.linkedin.com/in/patrick-blickman-9489572a/",
+      "location": "Scottsdale, AZ",
+      "revenue_band": "unknown",
+      "evidence": {
+        "revenue_sources": [],
+        "revenue_detail": "Revenue unknown. Employee count unknown from public sources. B2B SaaS / AI company. Cornell University educated. Revenue inferred as possibly $1M-$5M based on LinkedIn presence (500+ connections, company with apparent traction) but no confirming data found.",
+        "activity_check_note": "LinkedIn posts visible on B2B marketing, SaaS sales strategy, and GTM leadership topics, but frequency and recency could not be confirmed from web search snippets alone. Rule triggered: uncertain — insufficient data to confirm.",
+        "presence_flags": [
+          "No personal website or blog found",
+          "No podcast guest appearances discovered",
+          "No press interviews or bylines found in web search",
+          "Very low overall web discoverability"
+        ],
+        "presence_assessment": "Likely meets 3+ 'weak presence' criteria based on extremely low web discoverability. However, revenue data is missing which significantly reduces confidence."
+      },
+      "score": 6
+    }
+  ]
+}
